@@ -1,0 +1,9 @@
+.DS_Store
+bin/
+obj/
+dist/
+release/
+backups/
+previous-local-fix.override.cfg.txt
+SHA256SUMS.txt
+UPLOAD_NOTES_zh-CN.md

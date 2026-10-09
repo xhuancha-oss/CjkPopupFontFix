@@ -1,0 +1,12 @@
+{
+  "id": "CjkPopupFontFix",
+  "name": "模组弹窗中文字体修复 / CJK Popup Font Fix",
+  "author": "小灌猫",
+  "description": "全面修复模组动态创建的弹窗、按钮、标签、富文本和游戏内设置窗口在简体中文环境中显示方框乱码的问题。使用游戏自带中文字体，不包含或重新分发字体文件，不影响玩法。",
+  "version": "1.1.0",
+  "min_game_version": "0.107.1",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}
