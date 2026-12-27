@@ -7,7 +7,7 @@
     <EnableDynamicLoading>true</EnableDynamicLoading>
     <AssemblyName>CjkPopupFontFix</AssemblyName>
     <RootNamespace>CjkPopupFontFix</RootNamespace>
-    <Version>1.2.1</Version>
+    <Version>1.3.0</Version>
     <DebugType>embedded</DebugType>
   </PropertyGroup>
 
@@ -16,6 +16,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="backups/**/*.cs" />
     <Reference Include="GodotSharp">
       <HintPath>$(GameManagedDir)/GodotSharp.dll</HintPath>
       <Private>false</Private>
